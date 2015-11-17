@@ -4,7 +4,7 @@ There isn't much to place here, everything is set up very simply. However, there
 
 Once you've done that you've done that, you need to rename the `amd64` folder to `x64`, and be sure to copy `WinDivert64.sys` from the `x64` directory into the `x86` directory. This is because it's perfectly plausible to have a 32 bit application linking against the 32 bit `WinDivert.dll`, but running on a 64 bit system. The `WinDivert.dll` library will automatically select the appropriate driver (.sys file) based on the machine architecture it's running on. Therefore, include the 64 bit version even in your 32 bit programs.
 
-In the end, you have a directory structure like so:
+In the end, you should have a directory structure like so:
 
  - `Divert.Net\deps\windivert\CHANGELOG`
  - `Divert.Net\deps\windivert\doc`
