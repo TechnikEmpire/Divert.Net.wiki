@@ -1,8 +1,10 @@
 Welcome to the Divert.Net wiki!
 
-There isn't much to place here, everything is set up very simply. However, there is one minor thing to note. The Visual Studio project file for Divert.Net expects to find a release of WinDivert at `PROJECT_ROOT_DIR\deps\windivert\`. That is to say, you need to [download a release of WinDivert](https://github.com/basil00/Divert/releases) and extract the contents to the previously mentioned directory. 
+There isn't much to place here, everything is set up very simply. However, there is one minor thing to note. The Visual Studio project file for Divert.Net expects to find a release of WinDivert at `PROJECT_ROOT_DIR\deps\windivert\`. That is to say, you need to [download a release of WinDivert](https://github.com/basil00/Divert/releases) and extract the contents of the archive to the previously mentioned directory. 
 
-Once you've done that you've done that, you need to rename the `amd64` folder to `x64`, and be sure to copy `WinDivert64.sys` from the `x64` directory into the `x86` directory. This is because it's perfectly plausible to have a 32 bit application linking against the 32 bit `WinDivert.dll`, but running on a 64 bit system. The `WinDivert.dll` library will automatically select the appropriate driver (.sys file) based on the machine architecture it's running on. Therefore, include the 64 bit version even in your 32 bit programs.
+Once you've done that, you need to rename the `amd64` folder to `x64`, and be sure to copy `WinDivert64.sys` from the `x64` directory into the `x86` directory. This is because it's perfectly plausible to have a 32 bit application linking against the 32 bit `WinDivert.dll`, but running on a 64 bit system. 
+
+The `WinDivert.dll` library will automatically select the appropriate driver (.sys file) based on the machine architecture it's running on. In the event that it cannot find the appropriate driver, it'll crash. So, just include the 64 bit version even in your 32 bit programs.
 
 In the end, you should have a directory structure like so:
 
